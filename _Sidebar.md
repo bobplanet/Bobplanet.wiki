@@ -1,0 +1,1 @@
+- [프로젝트 기여자 되기](https://github.com/bobplanet/Bobplanet/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EC%97%AC%EC%9E%90%EA%B0%80-%EB%90%98%EC%96%B4%EB%B3%B4%EC%84%B8%EC%9A%94)
