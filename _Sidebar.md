@@ -1,5 +1,7 @@
+- [Home](https://github.com/bobplanet/Bobplanet/wiki)
 - [프로젝트를 시작한 이유](https://github.com/bobplanet/Bobplanet/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 - [프로젝트 기여자 되기](https://github.com/bobplanet/Bobplanet/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EC%97%AC%EC%9E%90%EA%B0%80-%EB%90%98%EC%96%B4%EB%B3%B4%EC%84%B8%EC%9A%94)
  - [테스터](https://github.com/bobplanet/Bobplanet/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EA%B8%B0%EC%97%AC%ED%95%98%EA%B8%B0:-%ED%85%8C%EC%8A%A4%ED%84%B0)
  - [자기학습](https://github.com/bobplanet/Bobplanet/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EA%B8%B0%EC%97%AC%ED%95%98%EA%B8%B0:-%EC%9E%90%EA%B8%B0%EA%B3%B5%EB%B6%80)
  - [제품개선](https://github.com/bobplanet/Bobplanet/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EA%B8%B0%EC%97%AC%ED%95%98%EA%B8%B0:-%EC%A0%9C%ED%92%88%EA%B0%9C%EC%84%A0)
+- [프로그램 구조](https://github.com/bobplanet/Bobplanet/wiki/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EA%B5%AC%EC%A1%B0)
