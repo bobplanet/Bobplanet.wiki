@@ -5,4 +5,6 @@
  - [자기학습](https://github.com/bobplanet/Bobplanet/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EA%B8%B0%EC%97%AC%ED%95%98%EA%B8%B0:-%EC%9E%90%EA%B8%B0%EA%B3%B5%EB%B6%80)
  - [제품개선](https://github.com/bobplanet/Bobplanet/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EA%B8%B0%EC%97%AC%ED%95%98%EA%B8%B0:-%EC%A0%9C%ED%92%88%EA%B0%9C%EC%84%A0)
  - [데이터분석](https://github.com/bobplanet/Bobplanet/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EA%B8%B0%EC%97%AC%ED%95%98%EA%B8%B0:-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D)
-- [프로그램 구조](https://github.com/bobplanet/Bobplanet/wiki/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EA%B5%AC%EC%A1%B0)
+- 프로젝트 설계
+ - [프로그램 구조](https://github.com/bobplanet/Bobplanet/wiki/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EA%B5%AC%EC%A1%B0)
+ - [링크 URL 규칙](https://github.com/bobplanet/Bobplanet/wiki/%EB%B0%A5%ED%94%8C%EB%9E%98%EB%8B%9B-%EB%A7%81%ED%81%AC-URL-%EA%B7%9C%EC%B9%99)
