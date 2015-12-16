@@ -14,6 +14,7 @@
 - tstore: T스토어
 - frontgate: 식당 정문 포스터
 - reargate: 식당 후문 NFC 스티커
+- conference: PUNCH 발표 등 오프라인 컨퍼런스
 
 ## utm_medium
 - 목적: 트래픽을 유도하는 매체의 타잎을 정의
